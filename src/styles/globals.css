@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700&display=swap');
+
+@import 'tailwindcss';
+@config '../../tailwind.config.js';
+
+/* Avoid @layer base here: PostCSS + Tailwind v3-style pipelines error without @tailwind base.
+   Plain CSS below works with Tailwind v4 (@import 'tailwindcss') and matches ink theme. */
+
+:root {
+  --color-surface: #1a1a1a;
+  --color-text-primary: #f5f5f5;
+  --color-border: #3d3d3d;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, sans-serif;
+  background-color: #0f0f0f;
+  color: #f5f5f5;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
